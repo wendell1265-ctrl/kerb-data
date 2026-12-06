@@ -1,7 +1,7 @@
 {
-  "dataVersion": 18,
+  "dataVersion": 19,
   "minAppVersion": "1.0",
-  "generatedAt": "2026-12-06T09:40:54Z",
+  "generatedAt": "2026-12-06T09:53:41Z",
   "files": [
     {
       "path": "tracks/albert-park.json",
@@ -130,8 +130,8 @@
     },
     {
       "path": "tracks/yas-marina.json",
-      "sha256": "cde3d9eac1dcb374960d09959be15a9c8ed803b082aa5df01d7fa19c03e94e44",
-      "size": 20335
+      "sha256": "440465bcd6fed61b0b2604cea912c6108f26ed6768bf99dd9c660a8208df037f",
+      "size": 20464
     },
     {
       "path": "tracks/zandvoort.json",
