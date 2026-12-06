@@ -23,8 +23,8 @@ from html.parser import HTMLParser
 JOLPICA = "https://api.jolpi.ca/ergast/f1"
 FIA = "https://www.fia.com"
 FIA_SEASON_PAGE = FIA + "/documents/championships/fia-formula-one-world-championship-14"
-# 일반 브라우저 User-Agent(개인 이메일 등을 넣지 않는다)
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"
+# 정직한 봇 User-Agent(개인 이메일 등을 넣지 않는다). 브라우저를 흉내 낸 UA는 Jolpica가 403으로 막는다(2026-12 확인).
+UA = "kerb-data-results/1.0 (+https://github.com/wendell1265-ctrl/kerb-data)"
 POINTS = [25, 18, 15, 12, 10, 8, 6, 4, 2, 1]   # 2026: 최고 랩 보너스 점수 없음
 
 
