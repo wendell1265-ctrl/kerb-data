@@ -220,8 +220,8 @@
         4
       ],
       "guide": {
-        "ko": "메인 스트레이트 끝의 1번은 진입이 넓고 안쪽으로 갈수록 조여드는 중속 좌코너다. 오르막의 2번 좌코너를 풀스로틀로 오르고, 언덕 꼭대기를 넘는 3번 우코너와 내리막의 4번 좌측 킹크를 지나 5번 헤어핀으로 향한다.",
-        "en": "Turn 1 at the end of the main straight is a medium-speed left-hander that is wide on entry and tightens toward the apex. Cars climb the uphill left at Turn 2 flat out, then go over the crest in the right-hander at Turn 3 and through the downhill left-hand kink at Turn 4 on the way to the hairpin at Turn 5."
+        "ko": "메인 스트레이트 끝의 1번은 진입이 넓고 안쪽으로 갈수록 조여드는 중속 좌코너다. 오르막의 2번 좌코너를 풀스로틀로 오르고, 언덕 꼭대기를 넘는 3번 우코너와 내리막의 4번 좌측 킹크를 지나 5번 헤어핀으로 향한다. 3번까지 풀스로틀로 이어 가면 1번 탈출부터 5번 진입까지 사실상 직선이 되고, 3번 뒤부터는 마른 노면 전용 스트레이트 모드 구간이다.",
+        "en": "Turn 1 at the end of the main straight is a medium-speed left-hander that is wide on entry and tightens toward the apex. Cars climb the uphill left at Turn 2 flat out, then go over the crest in the right-hander at Turn 3 and through the downhill left-hand kink at Turn 4 on the way to the hairpin at Turn 5. If cars stay flat out through Turn 3, the stretch from the Turn 1 exit to the Turn 5 entry is effectively a straight, and from after Turn 3 it is a dry-only Straight Mode zone."
       },
       "sim": {
         "summary": {
@@ -243,8 +243,8 @@
           }
         },
         "detail": {
-          "ko": "브레이킹: 1번은 100m 보드에서, 2번은 풀스로틀, 3번은 살짝 리프트\n기어: 1번 4단\n라인: 1번은 넓게 들어가 조여드는 에이펙스에 늦게 붙는다\n스로틀: 1번 탈출부터 일찍\n핵심: 3번 언덕을 넘을 때 차가 가벼워지니 부드럽게\n주의: 1번에서 일찍 꺾으면 조여드는 안쪽에서 밀린다",
-          "en": "Braking: 100 m board at T1, flat out at T2, a slight lift at T3\nGear: 4th at T1\nLine: Enter T1 wide and get onto the tightening apex late\nThrottle: Early from the T1 exit\nKey: The car goes light over the T3 crest, so be smooth\nWatch: Turn in early at T1 and you get pushed wide on the tightening inside"
+          "ko": "브레이킹: 1번은 100m 보드에서, 2번은 풀스로틀, 3번은 마른 노면 예선에선 풀스로틀(그 외엔 살짝 리프트)\n기어: 1번 4단\n라인: 1번은 넓게 들어가 조여드는 에이펙스에 늦게 붙는다\n스로틀: 1번 탈출부터 일찍\n핵심: 3번 언덕을 넘을 때 차가 가벼워지니 부드럽게\n주의: 1번에서 일찍 꺾으면 조여드는 안쪽에서 밀린다",
+          "en": "Braking: 100 m board at T1, flat out at T2, flat out at T3 in dry qualifying (otherwise a slight lift)\nGear: 4th at T1\nLine: Enter T1 wide and get onto the tightening apex late\nThrottle: Early from the T1 exit\nKey: The car goes light over the T3 crest, so be smooth\nWatch: Turn in early at T1 and you get pushed wide on the tightening inside"
         },
         "basis": {
           "ko": "참고용 · 세팅과 차량에 따라 다름",
@@ -263,8 +263,8 @@
         5
       ],
       "guide": {
-        "ko": "2021년 개편 때 넓어진 좌측 헤어핀이다. 탈출하자마자 약 1.2km의 서킷에서 가장 긴 직선이 이어지기 때문에, 진입 속도보다 탈출 속도가 훨씬 중요하다.",
-        "en": "A left-hand hairpin that was widened in the 2021 revamp. The longest straight on the circuit, about 1.2 km, starts right at the exit, so exit speed matters far more than entry speed."
+        "ko": "2021년 개편 때 넓어진 좌측 헤어핀이다. 탈출하자마자 약 1.2km의 서킷에서 가장 긴 직선이 이어지기 때문에, 진입 속도보다 탈출 속도가 훨씬 중요하다. 이 직선은 5번 뒤부터 6번 앞까지 전체가 스트레이트 모드 구간이다.",
+        "en": "A left-hand hairpin that was widened in the 2021 revamp. The longest straight on the circuit, about 1.2 km, starts right at the exit, so exit speed matters far more than entry speed. The whole straight, from the Turn 5 exit to the Turn 6 entry, is a Straight Mode zone."
       },
       "sim": {
         "summary": {
@@ -351,8 +351,8 @@
         9
       ],
       "guide": {
-        "ko": "8번은 두 번째 직선 위에서 거의 느껴지지 않을 만큼 살짝 휘는 왼쪽 곡선으로, 풀스로틀로 지난다. 직선 끝의 9번은 2021년에 예전 네 코너를 하나로 합쳐 만든 180도 뱅크 좌코너로, 기울어진 노면이 차를 돌려준다.",
-        "en": "Turn 8 is a left-hand curve on the second straight so slight that it is barely felt, taken flat out. Turn 9 at the end of the straight is a 180-degree banked left-hander made in 2021 by merging the four old corners into one, and the tilted surface helps turn the car."
+        "ko": "8번은 두 번째 직선 위에서 거의 느껴지지 않을 만큼 살짝 휘는 왼쪽 곡선으로, 풀스로틀로 지난다. 직선 끝의 9번은 2021년에 예전 네 코너를 하나로 합쳐 만든 180도 뱅크 좌코너로, 기울어진 노면이 차를 돌려준다. 1·2섹터는 직선 효율이 중요하지만, 9번부터는 다운포스가 중요한 구간으로 성격이 바뀐다.",
+        "en": "Turn 8 is a left-hand curve on the second straight so slight that it is barely felt, taken flat out. Turn 9 at the end of the straight is a 180-degree banked left-hander made in 2021 by merging the four old corners into one, and the tilted surface helps turn the car. Straight-line efficiency matters in sectors 1 and 2, but from Turn 9 the character changes and downforce becomes important."
       },
       "sim": {
         "summary": {
@@ -442,8 +442,8 @@
         16
       ],
       "guide": {
-        "ko": "13번 저속 좌코너를 지나면 서킷을 가로질러 걸친 야스 호텔 아래를 통과해 14번 좌코너로 들어간다. 14번은 탈출이 열려 있지만 욕심내면 사고가 나기 쉬운 곳이다. 고속 15번 우코너는 탈출에서 트랙 리밋을 넘기 쉽고, 마지막 16번은 탈출 트랙션이 메인 스트레이트 속도를 정한다.",
-        "en": "After the low-speed left-hander at Turn 13, cars pass under the Yas hotel, which spans the circuit, and enter the left-hander at Turn 14. The exit of Turn 14 is open, but it is an easy place to crash if a driver gets greedy. The fast right-hander at Turn 15 makes it easy to exceed track limits on exit, and at the final corner, Turn 16, traction on exit sets the speed down the main straight."
+        "ko": "13번 저속 좌코너를 지나면 서킷을 가로질러 걸친 야스 호텔 아래를 통과해 14번 좌코너로 들어간다. 14번은 탈출이 열려 있지만 욕심내면 사고가 나기 쉬운 곳이다. 고속 15번 우코너는 탈출에서 트랙 리밋을 넘기 쉽고, 마지막 16번은 탈출 트랙션이 메인 스트레이트 속도를 정한다. 해 질 녘에 출발해 레이스 중 트랙 온도가 빠르게 내려간다.",
+        "en": "After the low-speed left-hander at Turn 13, cars pass under the Yas hotel, which spans the circuit, and enter the left-hander at Turn 14. The exit of Turn 14 is open, but it is an easy place to crash if a driver gets greedy. The fast right-hander at Turn 15 makes it easy to exceed track limits on exit, and at the final corner, Turn 16, traction on exit sets the speed down the main straight. The race starts at dusk, so the track cools quickly."
       },
       "sim": {
         "summary": {
@@ -516,10 +516,36 @@
   ],
   "aero": {
     "season": 2026,
-    "status": "pending",
-    "straightModeZones": [],
-    "overtake": null,
-    "source": "2026 아부다비 GP 대회 주 FIA 발표 예정"
+    "status": "confirmed",
+    "straightModeZones": [
+      {
+        "from": 16,
+        "to": 1
+      },
+      {
+        "from": 3,
+        "to": 5
+      },
+      {
+        "from": 5,
+        "to": 6
+      },
+      {
+        "from": 8,
+        "to": 9
+      }
+    ],
+    "overtake": {
+      "detection": {
+        "corner": 16,
+        "position": "before"
+      },
+      "activation": {
+        "corner": 16,
+        "position": "after"
+      }
+    },
+    "source": "FIA 2026 Abu Dhabi GP Competition Notes - Circuit Map (Document 8, 2026-12-03, 원문 대조 완료): 스트레이트 모드 T16→T1·T3→T5·T5→T6·T8→T9 (작동 T16 뒤 70m·T4 앞 75m·T5 뒤 90m·T8 진입 뒤 70m, 저그립 시 90m·없음(T3→T5는 마른 노면 전용)·140m·T8 뒤 50m), 오버테이크 감지 T16 진입·작동 T16 뒤 75m"
   },
   "character": {
     "type": "permanent",
