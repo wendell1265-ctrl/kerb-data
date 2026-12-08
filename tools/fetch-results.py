@@ -196,8 +196,10 @@ ROW2_NC = re.compile(
     r"(?P<kmh>\d{2,3}\.\d{3}) (?P<fast>\d+:\d{2}\.\d{3}) (?P<on>\d+)$")
 
 
-# 출발하지 못한 드라이버는 팀·랩 수·상태만 있는 짧은 줄이다("Atlassian Williams F1 Team 0 DNS", 2026 라스베이거스 앨본)
-ROW2_DNS = re.compile(r"^(?P<team>.+?) (?P<laps>\d+) (?P<status>DNS|DSQ|DNQ)$")
+# 기록이 없는 드라이버는 팀·랩 수·상태만 있는 짧은 줄이다. 출발 못 함("Atlassian Williams F1 Team 0 DNS", 2026 라스베이거스 앨본),
+# 0랩 리타이어("Visa Cash App Racing Bulls F1 Team 0 DNF", 2026 아부다비 린드블라드)
+SHORT_STATUSES = ("DNF", "DNS", "DSQ", "DNQ", "NC")
+ROW2_DNS = re.compile(r"^(?P<team>.+?) (?P<laps>\d+) (?P<status>" + "|".join(SHORT_STATUSES) + r")$")
 
 
 def parse_classification(text):
@@ -227,7 +229,7 @@ def parse_classification(text):
         g = m2.groupdict()
         rows.append({
             "pos": None if nc else int(m.group("pos")), "no": int(m.group("no")), "name": " ".join(m.group("name").split()),
-            "team": g["team"], "laps": int(g["laps"]), "time": g.get("time"), "nc": nc or g.get("status") in ("DNS", "DSQ", "DNQ"),
+            "team": g["team"], "laps": int(g["laps"]), "time": g.get("time"), "nc": nc or g.get("status") in SHORT_STATUSES,   # 짧은 줄은 기록이 없어 항상 미분류
             "status": g.get("status"), "rest": g.get("rest"),
             "fast": g.get("fast"), "on": int(g["on"]) if g.get("on") else 0, "pts": int(g["pts"]) if g.get("pts") else 0,
         })
