@@ -46,6 +46,7 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add weather
             git commit -m "weather: $(ls weather | tr '\n' ' ')"
-            git pull --rebase -q
-            git push
+            # 다른 워크플로(race-results)·맥의 publish-data.sh와 겹쳐도 되도록 3번까지 다시 맞춰 올린다.
+            # weather/는 manifest에 들어가지 않는다(iOS 앱은 이 폴더를 읽지 않는다 — make-manifest.py는 tracks·glossary·circuit-map·results만 담는다).
+            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
           fi
