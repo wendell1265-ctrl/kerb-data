@@ -1,0 +1,52 @@
+name: weather
+
+# 레이스 주말(첫 세션 2일 전 ~ 결승 4시간 뒤) 서킷 날씨를 MET Norway에서 받아 weather/{trackId}.json으로 올린다(안드로이드 앱용).
+# 15분마다 깨어나지만 MET의 Expires 시각 전에는 요청하지 않는다(보통 약 30분마다 1번). 레이스 주말이 아니면 아무것도 하지 않는다.
+# 종료 코드 3(일시적 네트워크 오류)은 경고만 남기고 다음 실행에서 다시 시도한다.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      track:
+        description: "trackId(비워 두면 진행 중인 레이스 주말 자동)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weather
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Fetch weather
+        run: |
+          set +e
+          if [ -n "${{ github.event.inputs.track }}" ]; then
+            python tools/fetch-weather.py --track "${{ github.event.inputs.track }}" --force
+          else
+            python tools/fetch-weather.py
+          fi
+          code=$?
+          if [ $code -eq 3 ]; then exit 0; fi
+          exit $code
+      - name: Commit
+        run: |
+          if [ -n "$(git status --porcelain weather)" ]; then
+            git config user.name "kerb-data-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add weather
+            git commit -m "weather: $(ls weather | tr '\n' ' ')"
+            # 다른 워크플로(race-results)·맥의 publish-data.sh와 겹쳐도 되도록 3번까지 다시 맞춰 올린다.
+            # weather/는 manifest에 들어가지 않는다(iOS 앱은 이 폴더를 읽지 않는다 — make-manifest.py는 tracks·glossary·circuit-map·results만 담는다).
+            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          fi
